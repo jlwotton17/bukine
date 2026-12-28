@@ -3,6 +3,10 @@
   padding-block: var(--aire);
 }
 
+.editorial {
+  background: var(--blanco);
+}
+
 .palabra {
   display: flex;
   flex-wrap: wrap;
@@ -31,10 +35,9 @@
   margin-top: var(--aire);
 }
 
-.quienes svg {
-  width: min(100%, 13rem);
-  aspect-ratio: 147.7 / 300;
-  color: var(--vino);
+.quienes img {
+  width: min(100%, 16rem);
+  margin: -2.5rem 0 0 -2.25rem;
 }
 
 .quienes p {
@@ -110,7 +113,8 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .quienes svg {
-    width: 5.5rem;
+  .quienes img {
+    width: 8rem;
+    margin: -1.25rem 0 0 -1.1rem;
   }
 }

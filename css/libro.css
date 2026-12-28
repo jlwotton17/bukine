@@ -121,17 +121,11 @@
   overflow-wrap: break-word;
 }
 
-.cubierta svg {
+.cubierta img {
   position: absolute;
-  right: 9cqw;
-  bottom: 9cqw;
-  height: 62cqw;
-  aspect-ratio: 147.7 / 300;
-  color: var(--verde);
-}
-
-.cubierta:has(.largo) svg {
-  height: 38cqw;
+  bottom: 1cqw;
+  left: 7cqw;
+  width: 62cqw;
 }
 
 .etapa h2 {
@@ -244,12 +238,11 @@
   background: var(--negro);
 }
 
-.final svg {
+.final img {
   position: absolute;
-  bottom: 11cqw;
+  bottom: 6cqw;
   left: 50%;
-  height: 20cqw;
-  aspect-ratio: 147.7 / 300;
+  height: 32cqw;
   transform: translateX(-50%);
 }
 

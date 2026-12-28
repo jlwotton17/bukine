@@ -14,10 +14,10 @@
   padding-block: 1.5rem;
 }
 
-.logotipo svg {
+.logotipo img {
   display: block;
-  height: 3.25rem;
-  aspect-ratio: 531.7 / 200;
+  height: 5.25rem;
+  margin: -0.9rem 0 -1.1rem -1.05rem;
 }
 
 .encabezado nav {
@@ -97,10 +97,6 @@
   .presentacion {
     --pagina: min(74vw, 20rem);
     gap: 2rem;
-  }
-
-  .logotipo svg {
-    height: 2.75rem;
   }
 
   .encabezado nav {
