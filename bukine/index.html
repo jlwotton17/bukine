@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ediciones Bukiné</title>
+  <meta name="description" content="Bukiné es un estudio editorial independiente que acompaña a autores y profesionales en la transformación de sus ideas en publicaciones.">
+  <link rel="icon" href="img/isotipo.png" type="image/png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/portada.css">
+  <link rel="stylesheet" href="css/libro.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/secciones.css">
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+  <div class="portada" id="inicio">
+    <header class="encabezado contenedor">
+      <a class="logotipo" href="#inicio" aria-label="Ediciones Bukiné, inicio">
+        <img src="img/logotipo-negro.png" alt="">
+      </a>
+      <nav aria-label="Principal">
+        <a href="#editorial">Quiénes somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="presentacion contenedor">
+      <div class="saludo">
+        <h1>La historia comienza contigo</h1>
+        <p>Escribe tu título y míralo en la portada. Después abre el libro y recorre su camino, del manuscrito a la imprenta.</p>
+        <div class="campos">
+          <label for="titulo">Título de tu libro</label>
+          <input id="titulo" type="text" maxlength="60" autocomplete="off">
+          <label for="autor">Tu nombre</label>
+          <input id="autor" type="text" maxlength="40" autocomplete="name">
+        </div>
+      </div>
+
+      <div class="escena">
+        <div class="libro" id="libro" data-pagina="0">
+          <div class="base">
+            <div class="papel final">
+              <p class="final-autor" data-autor>Tu nombre</p>
+              <p class="final-titulo" data-titulo>Tu libro</p>
+              <a href="#contacto">Cuéntanos de tu libro</a>
+              <img src="img/isotipo.png" alt="">
+            </div>
+          </div>
+
+          <div class="hoja tapa">
+            <div class="cara frente cubierta">
+              <p class="cubierta-titulo" data-titulo>Tu libro</p>
+              <p class="cubierta-autor" data-autor>Tu nombre</p>
+              <img src="img/logotipo-blanco.png" alt="">
+            </div>
+            <div class="cara reverso">
+              <div class="papel etapa">
+                <h2>Manuscrito</h2>
+                <p>Todo empieza con tu texto, tal como lo tienes hoy.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hoja">
+            <div class="cara frente papel manuscrito">
+              <p>Mi abuela guardaba guardaba las cartas en una lata de galletas , nunca nos dijo de quien eran.</p>
+              <p>el dia que la abrimos la lata olía todavia a canela y las cartas empezaban todas igual: Ya casi llego.</p>
+            </div>
+            <div class="cara reverso papel etapa">
+              <h2>Corrección</h2>
+              <p>Cuidamos el contenido, el estilo y la ortografía sin borrar tu voz.</p>
+            </div>
+          </div>
+
+          <div class="hoja">
+            <div class="cara frente papel manuscrito corregido">
+              <p>Mi abuela guardaba <del>guardaba</del> las cartas en una lata de galletas<del> , nunca</del><ins>. Nunca</ins> nos dijo de <del>quien</del> <ins>quién</ins> eran.</p>
+              <p><del>el dia</del> <ins>El día</ins> que la abrimos<ins>,</ins> la lata olía <del>todavia</del> <ins>todavía</ins> a canela y las cartas empezaban todas igual: <ins>«</ins>Ya casi llego<ins>»</ins>.</p>
+            </div>
+            <div class="cara reverso papel etapa">
+              <h2>Diseño</h2>
+              <p>Damos forma a la portada, los interiores y las ilustraciones.</p>
+            </div>
+          </div>
+
+          <div class="hoja">
+            <div class="cara frente papel maquetado">
+              <p class="cornisa" data-titulo>Tu libro</p>
+              <div class="caja">
+                <p>Mi abuela guardaba las cartas en una lata de galletas. Nunca nos dijo de quién eran.</p>
+                <p>El día que la abrimos, la lata olía todavía a canela y las cartas empezaban todas igual: «Ya casi llego».</p>
+              </div>
+              <p class="folio">7</p>
+            </div>
+            <div class="cara reverso papel etapa">
+              <h2>Publicación</h2>
+              <p>Tramitamos el ISBN y lo llevamos a imprenta y a libro digital.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controles">
+          <button type="button" id="anterior" aria-label="Página anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="leyenda" aria-live="polite">
+            <p id="etapa-nombre">Abre el libro</p>
+            <p id="etapa-texto"></p>
+          </div>
+          <button type="button" id="siguiente" aria-label="Página siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section class="editorial" id="editorial">
+      <div class="contenedor">
+        <div class="definicion">
+          <p class="palabra"><dfn lang="fr">bouquiner</dfn> <span>[bukine]</span></p>
+          <p class="significado">Leer, en particular, por placer.</p>
+        </div>
+        <div class="quienes">
+          <img src="img/isotipo.png" alt="">
+          <div>
+            <h2>Quiénes somos</h2>
+            <p class="destacado">Bukiné es un estudio editorial independiente que acompaña a autores y profesionales en la transformación de sus ideas en publicaciones de excelencia como un producto de creación humana.</p>
+            <p>A través de un servicio integral, conocimiento especializado y procesos transparentes, trabajamos en colaboración con cada autor para desarrollar libros que respeten su visión y voz propia.</p>
+            <p>Entendemos que publicar un libro es un proceso personal que implica compartir perspectivas, conocimientos y experiencias. Por eso, construimos relaciones de confianza, hacemos sentir al autor acompañado y valoramos su participación en cada etapa.</p>
+            <p>Combinamos la estructura y el rigor de una editorial profesional con la flexibilidad y libertad creativa. Ofrecemos un acompañamiento en el que el autor participa activamente en las decisiones de su proyecto, con la confianza de contar con asesoría especializada y altos estándares de calidad editorial.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rumbo">
+      <div class="contenedor">
+        <div class="proposito">
+          <h2>Nuestro propósito</h2>
+          <p class="bajada">Nuestra razón de existir</p>
+          <p>Poner nuestra experiencia y conocimiento editorial al servicio de cada proyecto, ofreciendo publicaciones de excelencia y acompañando a cada autor en el camino de dar vida a su obra.</p>
+        </div>
+        <div>
+          <h3>Misión</h3>
+          <p class="bajada">Lo que hacemos y cómo lo hacemos</p>
+          <p>Dar vida a libros y publicaciones independientes, acompañando a cada autor con cercanía y empatía, y cuidando cada detalle para alcanzar la excelencia en el producto editorial.</p>
+        </div>
+        <div>
+          <h3>Visión</h3>
+          <p class="bajada">Hacia dónde nos dirigimos</p>
+          <p>Impulsar desde la edición independiente la producción y publicación de libros de alta calidad como un trabajo de creación humana.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="valores contenedor">
+      <h2>Nuestros valores</h2>
+      <p class="bajada">Lo que guía nuestra manera de hacer las cosas</p>
+      <div class="valores-lista">
+        <div>
+          <h3>Diversidad</h3>
+          <p>Creemos en el valor de las distintas perspectivas, historias y formas de entender el mundo. Nos interesa dar espacio a voces diversas y acercar nuevas ideas a públicos más amplios.</p>
+        </div>
+        <div>
+          <h3>Empatía</h3>
+          <p>Cada autor y cada proyecto tienen una historia y necesidades particulares. Escuchamos, comprendemos y acompañamos cada proceso desde una relación de respeto.</p>
+        </div>
+        <div>
+          <h3>Honestidad</h3>
+          <p>Construimos relaciones genuinas a partir de la confianza, hablando con claridad y actuando con responsabilidad en cada decisión.</p>
+        </div>
+        <div>
+          <h3>Excelencia</h3>
+          <p>Cuidamos cada detalle del proceso editorial, apostando por el rigor, la dedicación y la excelencia en cada publicación.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicios" id="servicios">
+      <div class="contenedor">
+        <h2>Servicios</h2>
+        <dl>
+          <div>
+            <dt>Edición y corrección</dt>
+            <dd>Edición de contenido, corrección de estilo y corrección ortotipográfica.</dd>
+          </div>
+          <div>
+            <dt>Diseño editorial</dt>
+            <dd>Portada, maquetación de interiores e ilustración.</dd>
+          </div>
+          <div>
+            <dt>Libro digital</dt>
+            <dd>Versión ePub de tu obra.</dd>
+          </div>
+          <div>
+            <dt>Impresión y registro</dt>
+            <dd>Tirajes digitales y offset, ISBN y registro.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="catalogo contenedor" id="catalogo">
+      <div class="catalogo-texto">
+        <h2>Catálogo</h2>
+        <p>Aquí vas a encontrar los libros que publiquemos. El tuyo puede ser uno de ellos.</p>
+      </div>
+      <ul class="estante">
+        <li class="ejemplar arena" aria-hidden="true"></li>
+        <li class="ejemplar verde" aria-hidden="true"></li>
+        <li class="ejemplar cubierta">
+          <p class="cubierta-titulo" data-titulo>Tu libro</p>
+          <p class="cubierta-autor" data-autor>Tu nombre</p>
+          <img src="img/logotipo-blanco.png" alt="">
+        </li>
+        <li class="ejemplar blanco" aria-hidden="true"></li>
+        <li class="ejemplar negro" aria-hidden="true"></li>
+      </ul>
+    </section>
+
+    <section class="frase">
+      <p class="contenedor">Bukiné convierte el acto de escribir y publicar en un encuentro entre ideas, personas y oficios, donde cada libro es el resultado de hacer las cosas con tiempo, intención y placer.</p>
+    </section>
+  </main>
+
+  <footer class="cierre" id="contacto">
+    <div class="contacto contenedor">
+      <div>
+        <h2>Cuéntanos de tu libro</h2>
+        <p>No importa si ya lo terminaste o si apenas es una idea. Escríbenos y platicamos.</p>
+        <a class="correo" href="mailto:hola@bukine.com">hola@bukine.com</a>
+      </div>
+      <form id="formulario">
+        <label for="nombre">Tu nombre</label>
+        <input id="nombre" type="text" autocomplete="name" required>
+        <label for="obra">Título del libro (opcional)</label>
+        <input id="obra" type="text" maxlength="60">
+        <label for="mensaje">De qué trata y en qué etapa va</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+        <button type="submit">Escribir correo</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </div>
+    <div class="pie contenedor">
+      <img src="img/logotipo-blanco.png" alt="Ediciones Bukiné">
+      <p>La historia comienza contigo</p>
+    </div>
+  </footer>
+
+  <script src="js/portada.js"></script>
+  <script src="js/libro.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>
