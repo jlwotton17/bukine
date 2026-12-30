@@ -1,28 +1,24 @@
-.cierre {
-  background: var(--vino);
-  color: var(--hueso);
-}
-
 .contacto {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
   gap: 3rem;
-  padding-block: var(--aire);
+  padding-top: calc(var(--aire) + 3rem);
 }
 
-.contacto > div p {
+.contacto h2 {
+  color: var(--merlot);
+}
+
+.contacto > div:first-child p {
   max-width: 26rem;
-  margin-block: 1.25rem 1.75rem;
-  font: 400 1.25rem/1.5 var(--serif);
-}
-
-.correo {
-  font-size: 1.25rem;
+  margin-block: 1.25rem 1.5rem;
 }
 
 .contacto form {
   display: grid;
   justify-items: start;
+  padding: clamp(2rem, 4vw, 3.5rem);
 }
 
 .contacto input,
@@ -32,51 +28,30 @@
   margin-bottom: 1.75rem;
   padding: 0.4rem 0;
   border: 0;
-  border-bottom: 1.5px solid var(--arena);
+  border-bottom: 1.5px solid var(--negro);
   border-radius: 0;
   background: transparent;
-  font: 400 1.25rem/1.4 var(--serif);
   resize: vertical;
 }
 
 .contacto input:focus,
 .contacto textarea:focus {
   outline: 0;
-  border-color: var(--blanco);
-  box-shadow: 0 1.5px 0 var(--blanco);
+  border-color: var(--oliva);
+  box-shadow: 0 1.5px 0 var(--oliva);
 }
 
-.contacto button {
-  min-height: 3rem;
-  padding: 0.6rem 1.5rem;
-  border: 0;
-  background: var(--hueso);
-  color: var(--vino);
-  font-weight: 600;
-  cursor: pointer;
+.contacto .boton {
+  background: var(--salvia);
+  color: var(--merlot);
 }
 
-.contacto button:hover {
-  background: var(--verde);
-  color: var(--negro);
+.contacto .boton:hover {
+  background: var(--mesa);
 }
 
 #aviso {
   margin-top: 1rem;
-}
-
-.pie {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding-bottom: 3rem;
-}
-
-.pie img {
-  height: 7.25rem;
-  margin: -1.25rem 0 -1.5rem -1.45rem;
 }
 
 @media (max-width: 40rem) {

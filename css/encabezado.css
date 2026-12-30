@@ -1,0 +1,94 @@
+.encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 1.5rem;
+}
+
+.logotipo img {
+  display: block;
+  height: 5.25rem;
+  margin: -0.9rem 0 -1.1rem -1.05rem;
+}
+
+.encabezado nav {
+  display: flex;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.encabezado nav a {
+  padding-block: 0.6rem;
+  background: repeating-linear-gradient(90deg, var(--oliva) 0 7px, transparent 7px 11px) 0 100% / 0 2px no-repeat;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-size 0.35s;
+}
+
+.encabezado nav a:hover,
+.encabezado nav a[aria-current] {
+  background-size: 100% 2px;
+}
+
+.pie {
+  margin-top: var(--aire);
+  background: var(--merlot);
+  color: var(--crema);
+}
+
+.pie-salvia {
+  background: var(--salvia);
+  color: var(--negro);
+}
+
+.pie-salvia img {
+  filter: brightness(0);
+}
+
+.pie .contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-block: 2.25rem;
+}
+
+.pie img {
+  height: 7.25rem;
+  margin: -1.1rem -1.25rem -1.15rem;
+}
+
+.redes {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.redes a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+.redes a:hover {
+  opacity: 0.7;
+}
+
+.redes svg {
+  fill: currentColor;
+  height: 1.125rem;
+}
+
+@media (max-width: 40rem) {
+  .encabezado nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 0.5rem;
+    font-size: 0.9375rem;
+  }
+}

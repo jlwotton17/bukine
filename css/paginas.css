@@ -1,0 +1,130 @@
+.quienes,
+.servicios,
+.catalogo {
+  padding-block: calc(var(--aire) + 3rem) var(--aire);
+}
+
+.quienes .destacado {
+  max-width: 54rem;
+  margin-inline: auto;
+  color: var(--merlot);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.quienes > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 3rem;
+  margin-top: 3rem;
+}
+
+.bajada {
+  margin-block: 0.25rem 1rem;
+  color: var(--oliva-oscuro);
+  font-weight: 700;
+}
+
+.proposito,
+.invitacion,
+.rumbo,
+.valores {
+  text-align: center;
+}
+
+.proposito p:last-child {
+  max-width: 50rem;
+  margin-inline: auto;
+  text-wrap: balance;
+  font: 400 clamp(1.375rem, 2.3vw, 1.75rem)/1.4 var(--titulos);
+}
+
+.rumbo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.rumbo h2 {
+  font-size: clamp(1.75rem, 3vw, 2.375rem);
+}
+
+.rumbo .marco > div {
+  height: 100%;
+  padding: clamp(2rem, 4vw, 3.5rem);
+}
+
+.valores {
+  padding-top: var(--aire);
+}
+
+.valores-lista {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3rem 2.5rem;
+  margin-top: 3rem;
+}
+
+.valores-lista p {
+  margin-top: 0.5rem;
+  font-size: 1.0625rem;
+}
+
+.servicios dl div {
+  background: repeating-linear-gradient(90deg, var(--oliva) 0 10px, transparent 10px 16px) 0 0 / 100% 2px no-repeat;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0.5rem 3rem;
+  align-items: baseline;
+  padding-block: 2rem;
+}
+
+.invitacion p {
+  margin-block: 1rem 2rem;
+}
+
+.catalogo .destacado {
+  max-width: 38rem;
+  margin-inline: auto;
+  color: var(--merlot);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.catalogo .repisa {
+  margin-top: 4rem;
+}
+
+.catalogo .tomo {
+  --libro: clamp(10rem, 28vw, 18rem);
+  flex: 0 1 calc(var(--libro) * 0.62);
+}
+
+.catalogo .cubierta {
+  flex: 0 0 var(--libro);
+}
+
+@media (max-width: 62rem) {
+  .quienes > div {
+    grid-template-columns: minmax(0, 42rem);
+    justify-content: center;
+  }
+
+  .valores-lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 40rem) {
+  .rumbo,
+  .valores-lista,
+  .servicios dl div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .catalogo .tomo:first-child,
+  .catalogo .tomo:last-child {
+    display: none;
+  }
+}

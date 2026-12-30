@@ -1,0 +1,128 @@
+[data-tela="espigas"] {
+  --tela: url("../img/telas/espigas.webp");
+  --ancho: 220px;
+  --hilo: var(--oliva);
+  --ambiente: #e1e3c8;
+  --mesa: #cfd2ab;
+}
+
+[data-tela="letras"] {
+  --tela: url("../img/telas/letras.webp");
+  --ancho: 386px;
+  --hilo: var(--merlot);
+  --ambiente: #e9dadb;
+  --mesa: #d8c1c5;
+}
+
+[data-tela="trazos"] {
+  --tela: url("../img/telas/trazos.webp");
+  --ancho: 200px;
+  --hilo: var(--oliva);
+  --ambiente: #eee6cb;
+  --mesa: #dfd3a9;
+}
+
+[data-tela="rizos"] {
+  --tela: url("../img/telas/rizos.webp");
+  --ancho: 280px;
+  --hilo: var(--salvia);
+  --ambiente: #d9e5f4;
+  --mesa: #bfd3ec;
+}
+
+[data-tela="conchas"] {
+  --tela: url("../img/telas/conchas.webp");
+  --ancho: 144px;
+  --hilo: var(--manzanilla);
+  --ambiente: #eee9dc;
+  --mesa: #dfd5bd;
+}
+
+[data-tela] {
+  background-image: var(--tela);
+  background-size: var(--ancho);
+}
+
+.etiqueta {
+  background: var(--blanco);
+  color: var(--negro);
+  outline: 1.5px dashed var(--hilo);
+  outline-offset: -0.6rem;
+}
+
+.guarda .contenedor {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: clamp(17rem, 46vh, 26rem);
+}
+
+.guarda .etiqueta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-width: min(100%, 26rem);
+  padding: 2.5rem 3rem;
+  transform: translateY(3rem);
+}
+
+.guarda h1 {
+  color: var(--merlot);
+  font-size: clamp(2.375rem, 5vw, 4rem);
+}
+
+.guarda img {
+  height: 7rem;
+  margin: -1rem 0 -1rem -1rem;
+}
+
+.marco {
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.marco > * {
+  padding: clamp(2rem, 6vw, 5rem);
+  background: var(--blanco);
+  outline: 1.5px dashed var(--hilo);
+  outline-offset: -0.75rem;
+}
+
+.repisa {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(0.5rem, 2vw, 1.75rem);
+  border-bottom: 0.5rem solid var(--merlot);
+}
+
+.tomo {
+  position: relative;
+  flex: 0 1 16rem;
+  aspect-ratio: 1 / 1.4;
+  border-radius: 0 0.25rem 0 0;
+  background-size: calc(var(--ancho) * 0.65);
+}
+
+.tomo::before,
+.cubierta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(to right, rgb(39 37 37 / 0.12), transparent 4%, rgb(39 37 37 / 0.32) 5.5%, transparent 8%);
+}
+
+@media (max-width: 40rem) {
+  .guarda .contenedor {
+    min-height: 15rem;
+  }
+
+  .guarda .etiqueta {
+    padding: 2rem 1.75rem;
+  }
+
+  .guarda img {
+    height: 5.5rem;
+  }
+}

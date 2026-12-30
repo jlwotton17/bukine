@@ -5,12 +5,9 @@ const obra = document.getElementById("obra");
 const mensaje = document.getElementById("mensaje");
 const aviso = document.getElementById("aviso");
 
-campoTitulo.addEventListener("change", () => {
-  obra.value = campoTitulo.value.trim();
-});
-
-campoAutor.addEventListener("change", () => {
-  nombre.value = campoAutor.value.trim();
+window.addEventListener("pageshow", () => {
+  obra.value ||= tuLibro.titulo.trim();
+  nombre.value ||= tuLibro.autor.trim();
 });
 
 formulario.addEventListener("submit", (evento) => {

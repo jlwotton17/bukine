@@ -1,11 +1,9 @@
 const libro = document.getElementById("libro");
 const hojas = [...libro.querySelectorAll(".hoja")];
-const etapas = [...libro.querySelectorAll(".etapa")];
 const base = libro.querySelector(".base");
 const botonAnterior = document.getElementById("anterior");
 const botonSiguiente = document.getElementById("siguiente");
-const etapaNombre = document.getElementById("etapa-nombre");
-const etapaTexto = document.getElementById("etapa-texto");
+const paginaNombre = document.getElementById("pagina-nombre");
 
 let pagina = 0;
 let inicioToque = 0;
@@ -21,10 +19,8 @@ function mostrarPagina(nueva) {
   });
   base.inert = pagina !== hojas.length;
 
-  const etapa = etapas[pagina - 1];
-  etapaNombre.textContent = etapa ? etapa.querySelector("h2").textContent : "Abre el libro";
-  etapaTexto.textContent = etapa ? etapa.querySelector("p").textContent : "";
-
+  const titulos = libro.querySelectorAll(".lamina-titulo");
+  paginaNombre.textContent = pagina ? titulos[pagina - 1].textContent : "Abre el libro";
   botonAnterior.disabled = pagina === 0;
   botonSiguiente.disabled = pagina === hojas.length;
 }
@@ -35,8 +31,7 @@ botonSiguiente.addEventListener("click", () => mostrarPagina(pagina + 1));
 libro.addEventListener("click", (evento) => {
   if (evento.target.closest("a")) return;
   const { left, width } = libro.getBoundingClientRect();
-  const ladoIzquierdo = evento.clientX < left + width / 2;
-  mostrarPagina(pagina + (ladoIzquierdo ? -1 : 1));
+  mostrarPagina(pagina + (evento.clientX < left + width / 2 ? -1 : 1));
 });
 
 libro.addEventListener("touchstart", (evento) => {
