@@ -25,7 +25,7 @@
   </header>
 
   <main>
-    <div class="guarda" data-tela="rizos">
+    <div class="guarda" data-tela="espigas">
       <div class="contenedor">
         <div class="etiqueta">
           <h1>Contacto</h1>
@@ -34,27 +34,37 @@
     </div>
 
     <section class="contacto contenedor">
-      <div>
-        <h2>Cuéntanos de tu libro</h2>
-        <p>No importa si ya lo terminaste o si apenas es una idea. Escríbenos y platicamos.</p>
-        <a href="mailto:hola@bukine.com">hola@bukine.com</a>
-      </div>
-      <div class="marco" data-tela="rizos">
-        <form id="formulario">
-          <label for="nombre">Tu nombre</label>
-          <input id="nombre" type="text" autocomplete="name" required>
-          <label for="obra">Título del libro (opcional)</label>
-          <input id="obra" type="text" maxlength="60">
-          <label for="mensaje">De qué trata y en qué etapa va</label>
-          <textarea id="mensaje" rows="4" required></textarea>
-          <button class="boton" type="submit">Escribir correo</button>
-          <p id="aviso" role="status"></p>
-        </form>
+      <div class="marco" data-tela="espigas">
+        <div>
+          <h2>Cuéntanos de tu libro</h2>
+          <p>No importa si ya lo terminaste o si apenas es una idea. Escríbenos y platicamos.</p>
+          <a href="mailto:hola@bukine.com">hola@bukine.com</a>
+          <form id="formulario">
+            <div>
+              <label for="nombre">Tu nombre</label>
+              <input id="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="obra">Título del libro (opcional)</label>
+              <input id="obra" type="text" maxlength="60">
+            </div>
+            <div class="ancho">
+              <label for="mensaje">De qué trata y en qué etapa va</label>
+              <textarea id="mensaje" rows="3" required></textarea>
+            </div>
+            <div>
+              <label for="caracteres">Número de caracteres con espacios del texto ya escrito</label>
+              <input id="caracteres" type="text" inputmode="numeric" maxlength="20">
+            </div>
+            <button class="boton" type="submit">Escribir correo</button>
+            <p id="aviso" class="ancho" role="status"></p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="pie pie-salvia">
+  <footer class="pie">
     <div class="contenedor">
       <img src="img/logotipo-blanco.png" alt="Ediciones Bukiné, la historia comienza contigo">
       <div class="redes">

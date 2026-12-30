@@ -5,7 +5,7 @@
 }
 
 .quienes .destacado {
-  max-width: 54rem;
+  max-width: 70rem;
   margin-inline: auto;
   color: var(--merlot);
   text-align: center;
@@ -64,6 +64,12 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 3rem 2.5rem;
   margin-top: 3rem;
+}
+
+.valores-lista img {
+  display: block;
+  height: 8rem;
+  margin: 0 auto 1.5rem;
 }
 
 .valores-lista p {

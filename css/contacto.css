@@ -1,31 +1,35 @@
 .contacto {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  align-items: center;
-  gap: 3rem;
   padding-top: calc(var(--aire) + 3rem);
+  text-align: center;
 }
 
 .contacto h2 {
   color: var(--merlot);
 }
 
-.contacto > div:first-child p {
-  max-width: 26rem;
-  margin-block: 1.25rem 1.5rem;
+.contacto h2 + p {
+  margin-block: 1rem 0.5rem;
+  text-wrap: balance;
 }
 
 .contacto form {
   display: grid;
-  justify-items: start;
-  padding: clamp(2rem, 4vw, 3.5rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 2rem 3rem;
+  margin-top: 3rem;
+  text-align: left;
+}
+
+.contacto .ancho {
+  grid-column: 1 / -1;
 }
 
 .contacto input,
 .contacto textarea {
+  display: block;
   width: 100%;
   min-height: 2.75rem;
-  margin-bottom: 1.75rem;
   padding: 0.4rem 0;
   border: 0;
   border-bottom: 1.5px solid var(--negro);
@@ -42,20 +46,19 @@
 }
 
 .contacto .boton {
-  background: var(--salvia);
-  color: var(--merlot);
+  justify-self: end;
 }
 
-.contacto .boton:hover {
-  background: var(--mesa);
+#aviso:empty {
+  display: none;
 }
 
-#aviso {
-  margin-top: 1rem;
-}
-
-@media (max-width: 40rem) {
-  .contacto {
+@media (max-width: 50rem) {
+  .contacto form {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contacto .boton {
+    justify-self: start;
   }
 }

@@ -37,15 +37,6 @@
   color: var(--crema);
 }
 
-.pie-salvia {
-  background: var(--salvia);
-  color: var(--negro);
-}
-
-.pie-salvia img {
-  filter: brightness(0);
-}
-
 .pie .contenedor {
   display: flex;
   flex-wrap: wrap;
