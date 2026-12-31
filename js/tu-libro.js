@@ -21,7 +21,7 @@ function mostrarTuLibro() {
   });
 
   document.querySelectorAll("[data-imagen]").forEach((imagen) => {
-    imagen.src = tuLibro.foto || "img/lineas/tortuga.svg";
+    imagen.src = tuLibro.foto || "img/dibujos/persona.webp";
     imagen.parentElement.classList.toggle("foto", tuLibro.foto !== "");
   });
 }

@@ -1,4 +1,6 @@
 [data-tela="espigas"] {
+  --sello: url("../img/isotipo-blanco.png");
+  --halo: transparent;
   --tela: url("../img/telas/espigas.webp");
   --ancho: 220px;
   --hilo: var(--oliva);
@@ -7,6 +9,8 @@
 }
 
 [data-tela="letras"] {
+  --sello: url("../img/isotipo-blanco.png");
+  --halo: transparent;
   --tela: url("../img/telas/letras.webp");
   --ancho: 386px;
   --hilo: var(--merlot);
@@ -15,6 +19,8 @@
 }
 
 [data-tela="trazos"] {
+  --sello: url("../img/isotipo-cafe.png");
+  --halo: var(--crema);
   --tela: url("../img/telas/trazos.webp");
   --ancho: 200px;
   --hilo: var(--oliva);
@@ -23,6 +29,8 @@
 }
 
 [data-tela="rizos"] {
+  --sello: url("../img/isotipo-cafe.png");
+  --halo: var(--crema);
   --tela: url("../img/telas/rizos.webp");
   --ancho: 280px;
   --hilo: var(--salvia);
@@ -31,6 +39,8 @@
 }
 
 [data-tela="conchas"] {
+  --sello: url("../img/isotipo-cafe.png");
+  --halo: var(--crema);
   --tela: url("../img/telas/conchas.webp");
   --ancho: 144px;
   --hilo: var(--manzanilla);
@@ -45,7 +55,7 @@
 
 .etiqueta {
   background: var(--blanco);
-  color: var(--negro);
+  color: var(--cafe);
   outline: 1.5px dashed var(--hilo);
   outline-offset: -0.6rem;
 }
@@ -68,13 +78,13 @@
 }
 
 .guarda h1 {
-  color: var(--merlot);
+  color: var(--cafe);
   font-size: clamp(2.375rem, 5vw, 4rem);
 }
 
 .guarda img {
-  height: 7rem;
-  margin: -1rem 0 -1rem -1rem;
+  height: 5.75rem;
+  margin: -0.75rem 0;
 }
 
 .marco {
@@ -102,6 +112,7 @@
   aspect-ratio: 1 / 1.4;
   border-radius: 0 0.25rem 0 0;
   background-size: calc(var(--ancho) * 0.65);
+  box-shadow: 0.25rem 0.1rem 0.35rem rgb(44 35 20 / 0.3), 0.85rem 0.35rem 1.25rem rgb(44 35 20 / 0.34);
 }
 
 .tomo::before,
@@ -110,7 +121,10 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(to right, rgb(39 37 37 / 0.12), transparent 4%, rgb(39 37 37 / 0.32) 5.5%, transparent 8%);
+  background:
+    linear-gradient(to right, rgb(44 35 20 / 0.34), transparent 1.5%, rgb(255 255 255 / 0.3) 3%, transparent 4.5%, rgb(44 35 20 / 0.42) 6%, rgb(255 255 255 / 0.28) 7.5%, transparent 11%),
+    linear-gradient(105deg, rgb(255 255 255 / 0.16), transparent 45%, rgb(44 35 20 / 0.14));
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.45), inset -2px -2px 3px rgb(44 35 20 / 0.3);
 }
 
 @media (max-width: 40rem) {
@@ -123,6 +137,6 @@
   }
 
   .guarda img {
-    height: 5.5rem;
+    height: 4.25rem;
   }
 }

@@ -3,8 +3,12 @@
   text-align: center;
 }
 
-.contacto h2 {
-  color: var(--merlot);
+.contacto .marco > div {
+  padding: clamp(1rem, 3vw, 2.5rem) clamp(0rem, 3vw, 3rem);
+  border: clamp(1.5rem, 6vw, 4.5rem) solid transparent;
+  border-image: url("../img/orla.svg") 100 / clamp(3.5rem, 8vw, 6.25rem);
+  background: linear-gradient(rgb(255 255 255 / 0.55), rgb(255 255 255 / 0.55)) var(--crema);
+  outline: 0;
 }
 
 .contacto h2 + p {
@@ -25,28 +29,25 @@
   grid-column: 1 / -1;
 }
 
-.contacto input,
-.contacto textarea {
+.contacto label {
   display: block;
-  width: 100%;
-  min-height: 2.75rem;
-  padding: 0.4rem 0;
-  border: 0;
-  border-bottom: 1.5px solid var(--negro);
-  border-radius: 0;
-  background: transparent;
+  margin-bottom: 0.4rem;
+}
+
+.contacto textarea {
   resize: vertical;
 }
 
-.contacto input:focus,
-.contacto textarea:focus {
-  outline: 0;
-  border-color: var(--oliva);
-  box-shadow: 0 1.5px 0 var(--oliva);
+.cierre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1.25rem 2rem;
 }
 
-.contacto .boton {
-  justify-self: end;
+.cierre img {
+  width: 8.5rem;
 }
 
 #aviso:empty {
@@ -58,7 +59,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .contacto .boton {
-    justify-self: start;
+  .cierre {
+    justify-content: space-between;
   }
 }
